@@ -1,0 +1,40 @@
+:root { color: #23332c; background: #f6f8f6; font: 16px/1.5 system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(940px, calc(100% - 32px)); margin-inline: auto; }
+header, footer { background: #e8efe8; }
+.bar, nav { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; }
+.bar { justify-content: space-between; padding-block: 1rem; }
+a { color: #245c3e; text-underline-offset: .2em; }
+.brand { font-weight: 700; text-decoration: none; }
+main { padding-block: 1.65rem; }
+section { margin-bottom: 1rem; padding: 1.35rem; background: white; border: 1px solid #dce5dc; border-radius: 8px; }
+h1, h2, h3 { margin: 0 0 .45rem; line-height: 1.2; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); }
+p { margin: 0 0 .65rem; }
+p:last-child { margin-bottom: 0; }
+.weather { margin-top: .9rem; }
+.weather a { margin-left: .4rem; font-size: .88rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: .8rem; }
+figure { margin: 0; }
+figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+figcaption { padding-top: .35rem; }
+.news { padding-block: .8rem; border-bottom: 1px solid #dce5dc; overflow-wrap: anywhere; }
+.news:last-child { border-bottom: 0; padding-bottom: 0; }
+time { color: #47594f; font-size: .9rem; }
+.feedback { max-width: 470px; display: grid; gap: .75rem; }
+.feedback > label { display: grid; gap: .2rem; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; padding: .5rem; border: 1px solid #88998e; border-radius: 4px; }
+textarea { resize: vertical; }
+button { justify-self: start; padding: .5rem 1rem; color: white; background: #245c3e; border: 0; border-radius: 4px; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+fieldset { margin: 0; border: 0; padding: 0; min-width: 0; }
+legend { padding: 0 0 .3rem; }
+.rating { display: flex; flex-wrap: wrap; gap: .4rem; }
+.rating label { position: relative; cursor: pointer; }
+.rating label > span { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; background: #edf3ee; border: 1px solid #88998e; border-radius: 4px; }
+.rating input, .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); }
+.rating input:checked + span { background: #245c3e; color: white; border-color: #245c3e; }
+.rating input:focus-visible + span { outline: 2px solid #245c3e; outline-offset: 2px; }
+.message { white-space: pre-wrap; }
