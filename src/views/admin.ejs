@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<%- include('head', { title: 'Сообщения — клуб выходного дня' }) %>
+<body>
+  <header><div class="wrap bar"><strong>Админка</strong><a href="/">На сайт</a></div></header>
+  <main class="wrap">
+    <section>
+      <h1>Входящие сообщения</h1>
+      <% if (!messages.length) { %>
+        <p>Пока сообщений нет.</p>
+      <% } %>
+      <% for (const entry of messages) { %>
+        <article class="news">
+          <h2><%= entry.name %></h2>
+          <p><%= entry.email %> · Оценка <%= entry.rating %> из 5</p>
+          <time datetime="<%= entry.date %>"><%= new Date(entry.date).toLocaleString('ru-RU', { timeZone: 'Europe/Moscow' }) %> (МСК)</time>
+          <p class="message"><%= entry.message %></p>
+        </article>
+      <% } %>
+    </section>
+  </main>
+</body>
+</html>
